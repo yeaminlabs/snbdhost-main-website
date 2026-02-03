@@ -1,0 +1,991 @@
+{
+    "en": {
+        "nav": {
+            "hosting": "Hosting",
+            "shared": "Shared Hosting",
+            "n8n": "n8n Hosting",
+            "domain": "Domain",
+            "servers": "Servers",
+            "blog": "Blog",
+            "support": "Support",
+            "contact": "Contact",
+            "dashboard": "My Dashboard",
+            "vps": "VPS Hosting"
+        },
+        "announcement": "⚡ Super Fast BDIX Hosting only ৳99/month - Start your website now with SNBD HOST!",
+        "hero": {
+            "badge": "Next-Gen Cloud Infrastructure",
+            "title_1": "FUTURE-READY",
+            "title_2": "AI HOSTING",
+            "title_3": "MADE SIMPLE.",
+            "subtitle": "Deploy your app in seconds on our blazing fast, AI-optimized infrastructure. Experience the raw performance of a global network built for speed.",
+            "cta_start": "Get Started",
+            "cta_plans": "Compare Plans",
+            "uptime": "Uptime",
+            "engine": "Engine",
+            "network": "Network",
+            "status_active": "Active"
+        },
+        "problem": {
+            "h2_1": "Hosting Shouldn't Be",
+            "h2_2": "This Hard.",
+            "subtitle": "We know the struggle. You just want to launch your idea, not fight with servers.",
+            "fix_this": "We built SNBD HOST to fix this.",
+            "items": {
+                "slow": {
+                    "title": "Slow Loading Times",
+                    "desc": "Losing visitors because your site takes forever to load."
+                },
+                "confusing": {
+                    "title": "Confusing Dashboards",
+                    "desc": "Getting lost in technical jargon and complex interfaces."
+                },
+                "fees": {
+                    "title": "Hidden Fees",
+                    "desc": "Surprise charges and upsells that weren't in the plan."
+                },
+                "support": {
+                    "title": "Non-existent Support",
+                    "desc": "Waiting days for a generic copy-pasted response."
+                }
+            }
+        },
+        "infra": {
+            "partner_badge": "Powered by Enterprise Partners & Licenses",
+            "h2_1": "Hosted with",
+            "h2_2": "NVMe Gen5",
+            "h2_3": "Infrastructure",
+            "h2_4": "AMD EPYC™",
+            "subtitle": "We don't just host; we accelerate. Our enterprise-grade hardware stack ensures your applications run at peak performance across the globe.",
+            "node_active": "Node-01 Active",
+            "health": "Hardware Health",
+            "features": {
+                "scripts": {
+                    "title": "Automated Scripts",
+                    "desc": "Install 400+ applications (WordPress, n8n, etc.) with a single click. Our automated stack handles the heavy lifting."
+                },
+                "edge": {
+                    "title": "Global Edge Nodes",
+                    "desc": "Strategic server locations in Bangladesh (BDIX) and globally to provide ultra-low latency for every user."
+                },
+                "smtp": {
+                    "title": "SMTP Solutions",
+                    "desc": "High-deliverability mail servers included with every domain. Professional communication made simple."
+                },
+                "ddos": {
+                    "title": "DDoS Shield",
+                    "desc": "L3-L7 protection integrated at the core. Your business stays online, regardless of the attack scale."
+                }
+            },
+            "stats": {
+                "processor": "PROCESSOR",
+                "storage": "STORAGE",
+                "uptime": "UPTIME",
+                "stability": "Enterprise Stability"
+            }
+        },
+        "solution": {
+            "badge": "Why Choose SNBD Host",
+            "h2_1": "A Smarter Way to",
+            "h2_2": "Host.",
+            "subtitle": "We stripped away the complexity and built a platform designed for performance and growth.",
+            "not_convinced": "Not convinced yet?",
+            "explore": "Explore all our features and specs in detail.",
+            "cta": "View All Features",
+            "items": {
+                "ai": {
+                    "title": "AI & Automation Ready",
+                    "desc": "Optimized environments for running n8n, Python scripts, and AI agents without timeouts.",
+                    "recommended": "Recommended for AI"
+                },
+                "bdix": {
+                    "title": "BDIX Ultra-Low Latency",
+                    "desc": "Lightning fast access for users in Bangladesh with direct BDIX connectivity."
+                },
+                "global": {
+                    "title": "Global Premium Network",
+                    "desc": "Deploy instantly in US, EU, or SG regions with premium tier bandwidth."
+                },
+                "support": {
+                    "title": "Real 24/7 Human Support",
+                    "desc": "Chat with actual engineers, not bots. We fix issues in minutes, not days."
+                },
+                "security": {
+                    "title": "Enterprise Grade Security",
+                    "desc": "Free SSL, DDoS protection, and automated daily backups included."
+                }
+            }
+        },
+        "shared": {
+            "hero_badge": "Managed Shared Hosting",
+            "hero_title_1": "PERFORMANCE",
+            "hero_title_2": "UNLEASHED.",
+            "hero_subtitle": "Experience raw speed with Litespeed Enterprise & Gen5 NVMe storage. We've engineered the perfect stack for your next big idea.",
+            "cta_start": "Start Hosting",
+            "cta_specs": "View Specs",
+            "stat_drive": "NVMe Drive",
+            "stat_network": "Network",
+            "stat_latency": "Latency",
+            "pricing_title": "Simple, Transparent Pricing",
+            "pricing_subtitle": "No hidden fees. Powerful hosting for every stage.",
+            "monthly": "Monthly",
+            "yearly": "Yearly",
+            "price_currency": "৳",
+            "per_month": "/mo",
+            "popular_badge": "Most Popular",
+            "cta_choose": "Choose {plan}",
+            "compare_link": "Compare full feature table",
+            "infra": {
+                "badge": "The Infrastructure",
+                "title_1": "BUILT FOR THE",
+                "title_2": "NEXT DECADE.",
+                "desc": "We've moved beyond standard \"cloud\" hosting. Our isolated node structure combined with hardware-level AI protection ensures maximum delivery speed and zero-day defense.",
+                "sla": "Global SLA",
+                "monitoring": "Live Monitoring",
+                "feat_isolation": "HARDWARE-LEVEL ISOLATION",
+                "feat_disaster": "AUTOMATED DISASTER RECOVERY"
+            },
+            "tech_marquee": "Ecosystem Partners & Enterprise Stack",
+            "plans": {
+                "starter": {
+                    "name": "Starter",
+                    "desc": "Ideally for personal sites."
+                },
+                "pro": {
+                    "name": "Pro",
+                    "desc": "Ideally for growing startups."
+                },
+                "business": {
+                    "name": "Business",
+                    "desc": "Ideally for scale-ups."
+                }
+            },
+            "features": {
+                "f1": "1 Website",
+                "f2": "10GB NVMe Storage",
+                "f3": "Free SSL",
+                "f4": "Standard Support",
+                "f5": "1 vCPU / 2GB RAM",
+                "f6": "5 Websites",
+                "f7": "25GB NVMe Storage",
+                "f8": "Free Domain",
+                "f9": "Priority Support",
+                "f10": "AI Visualization",
+                "f11": "4 vCPU / 8GB RAM",
+                "f12": "Unlimited Sites",
+                "f13": "100GB NVMe Storage",
+                "f14": "Free Domain + Privacy",
+                "f15": "24/7 VIP Support",
+                "f16": "10 vCPU / 16GB RAM"
+            }
+        },
+        "domain": {
+            "hero_badge": "Secure Your Digital Identity",
+            "hero_title_1": "YOUR DOMAIN",
+            "hero_title_2": "IS YOUR",
+            "hero_title_3": "IDENTITY.",
+            "hero_subtitle": "Secure your digital footprint with SNBD HOST.",
+            "hero_subtitle_bold": "100% Ownership",
+            "hero_subtitle_rest": ", Real-Time DNS, and Privacy Protection included standard.",
+            "search_placeholder": "Find your perfect domain...",
+            "search_btn": "SEARCH",
+            "stats": {
+                "tlds": "TLDs",
+                "privacy": "Privacy",
+                "activation": "Activation",
+                "instant": "Instant"
+            },
+            "features": {
+                "whois": {
+                    "title": "Whois Privacy",
+                    "desc": "Keep your personal information safe from spammers and public databases."
+                },
+                "dns": {
+                    "title": "Advanced DNS",
+                    "desc": "Full control over your DNS records with global propagation in minutes."
+                },
+                "ownership": {
+                    "title": "Full Ownership",
+                    "desc": "You have complete control and ownership over every domain you register."
+                }
+            },
+            "visuals": {
+                "protection": "Protection::Active"
+            },
+            "pricing": {
+                "title": "PRICING",
+                "subtitle": "Transparent renewals. No hidden fees.",
+                "view_all": "View Full Price List",
+                "popular": "Popular",
+                "renewal": "Renewal",
+                "transfer": "Transfer",
+                "search_tld": "Search {tld}",
+                "per_year": "/yr"
+            }
+        },
+        "n8n": {
+            "hero_badge": "Managed n8n Automation",
+            "hero_title_1": "CONNECT",
+            "hero_title_2": "AUTOMATE",
+            "hero_title_3": "SCALE.",
+            "hero_subtitle": "Deploy managed, Docker-based n8n instances with unlimited execution. Zero infra stress, maximum creative power.",
+            "cta_deploy": "Deploy My Node",
+            "cta_specs": "View Specs",
+            "stats": {
+                "stack": "Stack",
+                "network": "Network",
+                "storage": "Storage"
+            },
+            "console": {
+                "found": "[FOUND]",
+                "engine": "Engine connected",
+                "queue": "Queue worker initialized",
+                "active": "NODE ACTIVE"
+            },
+            "features_title": "What I can Do with N8N Hosting?",
+            "features": {
+                "f1": {
+                    "title": "AUTOMATE REPETITIVE TASKS",
+                    "desc": "Save hours by automating tasks like sending emails, posting to social media, or updating spreadsheets — all without coding."
+                },
+                "f2": {
+                    "title": "CONNECT YOUR FAVORITE APPS",
+                    "desc": "Link tools like Gmail, Google Sheets, Telegram, Notion, Slack, and over 300+ apps to work together smoothly."
+                },
+                "f3": {
+                    "title": "BOOST YOUR BUSINESS",
+                    "desc": "Automate lead generation, CRM updates, reminders, reports, and more. Grow faster while doing less manual work."
+                },
+                "f4": {
+                    "title": "USE AI FOR DECISIONS",
+                    "desc": "Connect OpenAI, GPT, or other AI tools to write emails, analyze text, create replies, or make smart choices inside your workflows."
+                },
+                "f5": {
+                    "title": "CUSTOM LOGIC",
+                    "desc": "Add filters, conditions, delays, and triggers to control how and when tasks run. Your automation, your rules."
+                },
+                "f6": {
+                    "title": "PRIVATE & SECURE",
+                    "desc": "All your workflows run on your own server — fast, secure, and fully under your control. No third-party limits or spying."
+                }
+            },
+            "instance": {
+                "title": "Instance Selection",
+                "subtitle": "Optimized instances for high-concurrency automations, deployed on enterprise Grade A hardware.",
+                "popular": "Popular Choice",
+                "cycle": {
+                    "monthly": "Monthly",
+                    "yearly": "Yearly",
+                    "free": "2 Mo Free"
+                },
+                "specs": {
+                    "cpu": "CPU Power",
+                    "ram": "Memory",
+                    "nvme": "NVMe SSD",
+                    "db": "DB Type",
+                    "flow": "Flow Mode"
+                },
+                "benefits": {
+                    "deploy": "Instant Deploy n8n",
+                    "backup": "Daily Backup Included"
+                },
+                "cta": "Order Now",
+                "footer": "All plans include free SSL, n8n binary, and 24/7 technical assistance.",
+                "footer_custom": "Need a custom enterprise solution? Contact us."
+            }
+        },
+        "about": {
+            "story_badge": "The SNBD Story",
+            "h2_1": "Built by Innovators,",
+            "h2_2": "For the Future.",
+            "desc": "SNBD HOST started as a small project with a big goal: to provide the fastest hosting experience in Bangladesh. We felt the frustration of slow BDIX connections and generic support. So, we built our own infrastructure from the ground up.",
+            "quote": "\"Our goal isn't to be the biggest hosting provider, but to be the most reliable partner in your digital journey.\"",
+            "founder": "SNBD Founder Team",
+            "department": "Innovation Department",
+            "mission": {
+                "title": "Our Mission",
+                "desc": "To democratize high-performance infrastructure for every developer and startup in Bangladesh."
+            },
+            "vision": {
+                "title": "Our Vision",
+                "desc": "Becoming the global backbone for AI-driven applications and next-gen web experiences."
+            },
+            "community": {
+                "title": "Community First",
+                "desc": "We don't just provide servers; we build relationships through human-centric support."
+            },
+            "cta_title": "Join the Digital Revolution",
+            "cta_desc": "Ready to experience infrastructure built for winners? Join 10,000+ businesses growing on SNBD HOST.",
+            "cta_btn": "Start Your Journey Now 🚀"
+        },
+        "footer": {
+            "desc": "Next-generation hosting infrastructure for developers, startups, and AI innovators.",
+            "product": "Product",
+            "company": "Company",
+            "newsletter_title": "Stay Updated",
+            "newsletter_desc": "Subscribe for latest updates and AI hosting tips.",
+            "email_placeholder": "Enter your email",
+            "copyright": "&copy; 2024 SNBD HOST. All rights reserved.",
+            "status": "Systems Operational",
+            "cta_launch": "Ready to Launch?",
+            "cta_btn": "Get Started Today"
+        },
+        "quiz": {
+            "progress": "Question {current} of {total}",
+            "thinking": "Analyzing your requirements...",
+            "result_title": "Perfect Match Found!",
+            "result_subtitle": "Based on your needs, we recommend:",
+            "match_badge": "100% MATCH",
+            "stats": {
+                "ai_business": "Best for AI & Growing Business",
+                "guarantee": "30-Day Money Back Guarantee"
+            },
+            "cta_launch": "Launch Server Now",
+            "questions": {
+                "q1": {
+                    "text": "What are you building?",
+                    "options": {
+                        "business": "Business Website",
+                        "app": "Web Application",
+                        "ai": "AI / Automation",
+                        "personal": "Personal Blog"
+                    }
+                },
+                "q2": {
+                    "text": "Expected traffic?",
+                    "options": {
+                        "low": "Just starting (<1k)",
+                        "medium": "Growing (10k+)",
+                        "high": "High Traffic (100k+)"
+                    }
+                },
+                "q3": {
+                    "text": "Budget preference?",
+                    "options": {
+                        "budget": "Budget Friendly",
+                        "value": "Best Value",
+                        "performance": "Max Performance"
+                    }
+                },
+                "q4": {
+                    "text": "Audience location?",
+                    "options": {
+                        "bd": "Bangladesh (BDIX)",
+                        "global": "International",
+                        "mixed": "Both"
+                    }
+                },
+                "q5": {
+                    "text": "What matters most?",
+                    "options": {
+                        "speed": "Speed",
+                        "support": "Support",
+                        "price": "Price"
+                    }
+                },
+                "q6": {
+                    "text": "Who is this for?",
+                    "options": {
+                        "personal": "Myself",
+                        "business": "Business",
+                        "client": "Client"
+                    }
+                },
+                "q7": {
+                    "text": "Migration or new?",
+                    "options": {
+                        "new": "Starting Fresh",
+                        "migration": "Migrating Site"
+                    }
+                }
+            }
+        },
+        "trust": {
+            "title": "Trusted Performance.",
+            "subtitle": "Don't just take our word for it.",
+            "stats": {
+                "uptime": "Uptime",
+                "sites": "Sites Hosted",
+                "latency": "BDIX Latency",
+                "support": "Expert Support"
+            },
+            "testimonials": {
+                "t1": {
+                    "quote": "SNBD Host completely changed our workflow. The BDIX latency is non-existent, and support is actually helpful.",
+                    "author": "Ahmed R.",
+                    "role": "CTO, TechBD"
+                },
+                "t2": {
+                    "quote": "I moved my n8n automations here and they run 24/7 without a hiccup. Finally a host that understands AI agents.",
+                    "author": "Sarah J.",
+                    "role": "Automation Engineer"
+                },
+                "t3": {
+                    "quote": "The migration was instant. Performance increased by 400% compared to my old shared hosting.",
+                    "author": "Tanvir H.",
+                    "role": "Founder, ShopNow"
+                }
+            }
+        },
+        "vps": {
+            "hero_badge": "Extreme Performance Nodes",
+            "hero_title_1": "SCALABLE",
+            "hero_title_2": "CLOUD VPS",
+            "hero_title_3": "INSTANT DEPLOY.",
+            "hero_subtitle": "Enterprise-grade cloud servers with AMD EPYC™ processors and Gen5 NVMe storage.",
+            "step_region": "1. Choose Region",
+            "step_image": "2. Choose Image",
+            "step_size": "3. Choose Size",
+            "deploy_btn": "Deploy Droplet",
+            "hourly": "hr",
+            "monthly": "mo",
+            "recommended": "Recommended",
+            "regions": {
+                "ny": "New York",
+                "sf": "San Francisco",
+                "ams": "Amsterdam",
+                "sg": "Singapore",
+                "lon": "London",
+                "fra": "Frankfurt",
+                "tor": "Toronto",
+                "blr": "Bangalore",
+                "syd": "Sydney"
+            },
+            "plans": {
+                "shared": "SHARED CPU",
+                "dedicated": "DEDICATED CPU",
+                "basic": "Basic",
+                "general": "General Purpose",
+                "cpu": "CPU-Optimized",
+                "memory": "Memory-Optimized",
+                "storage": "Storage-Optimized",
+                "regular": "Regular",
+                "premium_intel": "Premium Intel",
+                "premium_amd": "Premium AMD",
+                "ssd": "SSD",
+                "nvme": "NVMe SSD"
+            }
+        },
+        "support": {
+            "hero_title": "How can we help?",
+            "hero_subtitle": "Find answers, chat with our team, or get technical assistance anytime.",
+            "search_placeholder": "Search documentation...",
+            "channels": {
+                "docs_title": "Documentation",
+                "docs_desc": "Browse tutorials and guides",
+                "chat_title": "Live Chat",
+                "chat_desc": "Chat on WhatsApp",
+                "ticket_title": "Support Ticket",
+                "ticket_desc": "Open a ticket for expert help",
+                "call_title": "Phone Support",
+                "call_desc": "Talk to an expert directly"
+            },
+            "faq": {
+                "title": "Frequently Asked Questions",
+                "q1": "How do I migrate my site?",
+                "a1": "We offer free migration services! Just open a ticket and our team will handle the rest.",
+                "q2": "What payment methods do you accept?",
+                "a2": "We accept bKash, Nagad, Rocket, Bank Transfer, and all major Credit Cards.",
+                "q3": "Do you offer refunds?",
+                "a3": "Yes, we have a 30-day money-back guarantee for all shared hosting plans."
+            },
+            "contact": {
+                "email": "Email Us",
+                "office": "Visit Our Office"
+            }
+        }
+    },
+    "bn": {
+        "nav": {
+            "hosting": "হোস্টিং",
+            "shared": "শেয়ারড হোস্টিং",
+            "n8n": "n8n হোস্টিং",
+            "domain": "ডোমেইন",
+            "servers": "সার্ভার",
+            "blog": "ব্লগ",
+            "support": "সাপোর্ট",
+            "contact": "যোগাযোগ",
+            "dashboard": "মাই ড্যাশবোর্ড",
+            "vps": "ভিপিএস হোস্টিং"
+        },
+        "announcement": "⚡ সুপার ফাস্ট BDIX হোস্টিং মাত্র ৳৯৯/মাস - SNBD HOST-এর সাথে আপনার ওয়েবসাইট এখনই চালু করুন!",
+        "hero": {
+            "badge": "নেক্সট-জেন ক্লাউড ইনফ্রাস্ট্রাকচার",
+            "title_1": "ফিউচার-রেডি",
+            "title_2": "এআই হোস্টিং",
+            "title_3": "পুরোটাই সহজ।",
+            "subtitle": "আমাদের অতি দ্রুত, এআই-অপ্টিমাইজড ইনফ্রাস্ট্রাকচারে কয়েক সেকেন্ডেই আপনার অ্যাপ ডেপ্লয় করুন। অবিশ্বাস্য গতির জন্য তৈরি গ্লোবাল নেটওয়ার্কের সেরা পারফরম্যান্স অনুভব করুন।",
+            "cta_start": "শুরু করুন",
+            "cta_plans": "প্ল্যান তুলনা করুন",
+            "uptime": "আপটাইম",
+            "engine": "ইঞ্জিন",
+            "network": "নেটওয়ার্ক",
+            "status_active": "সক্রিয়"
+        },
+        "problem": {
+            "h2_1": "হোস্টিং কেন হবে",
+            "h2_2": "এতটা কঠিন?",
+            "subtitle": "আমরা আপনার সমস্যা বুঝি। আপনি শুধু আপনার আইডিয়া নিয়ে কাজ করতে চান, সার্ভারের সাথে যুদ্ধ করতে নয়।",
+            "fix_this": "আমরা এই সমস্যা সমাধানের জন্যই SNBD HOST তৈরি করেছি।",
+            "items": {
+                "slow": {
+                    "title": "ধীরগতির লোডিং স্পিড",
+                    "desc": "সাইট লোড হতে অতিরিক্ত সময় নেওয়ার কারণে আপনি মূল্যবান ভিজিটর হারাচ্ছেন।"
+                },
+                "confusing": {
+                    "title": "জটিল ড্যাশবোর্ড",
+                    "desc": "টেকনিক্যাল শব্দ এবং জটিল ইন্টারফেসে প্রায়ই খেই হারিয়ে ফেলছেন।"
+                },
+                "fees": {
+                    "title": "লুকানো চার্জ",
+                    "desc": "হঠাৎ আসা চার্জ এবং অতিরিক্ত খরচ যা আপনার প্ল্যানে ছিল না।"
+                },
+                "support": {
+                    "title": "দুর্বল কাস্টমার সাপোর্ট",
+                    "desc": "একটি সাধারণ কপি-পেস্ট করা উত্তরের জন্য দিনের পর দিন অপেক্ষা করতে হয়।"
+                }
+            }
+        },
+        "infra": {
+            "partner_badge": "এন্টারপ্রাইজ পার্টনার এবং লাইসেন্স সরাসরি অনুমোদিত",
+            "h2_1": "হোস্ট করা হয়েছে",
+            "h2_2": "NVMe Gen5",
+            "h2_3": "ইনফ্রাস্ট্রাকচার-এ",
+            "h2_4": "AMD EPYC™",
+            "subtitle": "আমরা শুধু হোস্টিং দিই না; আমরা গতি বৃদ্ধি করি। আমাদের এন্টারপ্রাইজ-গ্রেড হার্ডওয়্যার আপনার অ্যাপ্লিকেশনকে বিশ্বজুড়ে সেরা পারফরম্যান্সে রাখতে সাহায্য করে।",
+            "node_active": "Node-01 একটিভ",
+            "health": "হার্ডওয়্যার হেলথ",
+            "features": {
+                "scripts": {
+                    "title": "অটোমেটেড স্ক্রিপ্ট",
+                    "desc": "মাত্র এক ক্লিকেই ৪০০+ অ্যাপ্লিকেশন (ওয়ার্ডপ্রেস, n8n ইত্যাদি) ইনস্টল করুন। আমাদের অটোমেটেড স্ট্যাক সমস্ত জটিলতা সামলায়।"
+                },
+                "edge": {
+                    "title": "গ্লোবাল এজ নোডস",
+                    "desc": "বাংলাদেশে (BDIX) এবং বিশ্বব্যাপী স্ট্র্যাটেজিক সার্ভার লোকেশন প্রতিটি ব্যবহারকারীর জন্য অতি-নিম্ন ল্যাটেন্সি নিশ্চিত করে।"
+                },
+                "smtp": {
+                    "title": "SMTP সমাধান",
+                    "desc": "উচ্চ-ডেলিভারেবিলিটি মেইল সার্ভার আপনার ডোমেইনের সাথে অন্তর্ভুক্ত। পেশাদার যোগাযোগ এখন অনেক সহজ।"
+                },
+                "ddos": {
+                    "title": "DDoS শিল্ড",
+                    "desc": "মূলে সংযুক্ত L3-L7 সুরক্ষা। আক্রমণের ধরন যাই হোক না কেন আপনার ব্যবসা থাকবে নিরবচ্ছিন্ন।"
+                }
+            },
+            "stats": {
+                "processor": "প্রসেসর",
+                "storage": "স্টোরেজ",
+                "uptime": "আপটাইম",
+                "stability": "এন্টারপ্রাইজ স্ট্যাবিলিটি"
+            }
+        },
+        "solution": {
+            "badge": "কেন SNBD Host বেছে নেবেন",
+            "h2_1": "হোস্টিং করার",
+            "h2_2": "স্মার্ট সমাধান।",
+            "subtitle": "আমরা জটিলতা কমিয়ে এমন একটি প্ল্যাটফর্ম তৈরি করেছি যা আপনার পারফরম্যান্স ও গ্রোথ নিশ্চিত করবে।",
+            "not_convinced": "এখনও ভাবছেন?",
+            "explore": "আমাদের সমস্ত ফিচার এবং স্পেকস বিস্তারিতভাবে দেখুন।",
+            "cta": "সব ফিচার দেখুন",
+            "items": {
+                "ai": {
+                    "title": "এআই এবং অটোমেশন রেডি",
+                    "desc": "n8n, পাইথন স্ক্রিপ্ট এবং এআই এজেন্ট কোনো টাইমআউট ছাড়াই চালানোর জন্য উপযোগী পরিবেশ।",
+                    "recommended": "এআই এর জন্য সেরা"
+                },
+                "bdix": {
+                    "title": "BDIX আল্ট্রা-লো ল্যাটেন্সি",
+                    "desc": "সরাসরি BDIX কানেক্টিভিটির মাধ্যমে বাংলাদেশের ইউজারদের জন্য সুপারফাস্ট অ্যাক্সেস।"
+                },
+                "global": {
+                    "title": "গ্লোবাল প্রিমিয়াম নেটওয়ার্ক",
+                    "desc": "প্রিমিয়াম টিয়ার ব্যান্ডউইথ সহ ইউএস, ইইউ বা সিঙ্গাপুর অঞ্চলে তাৎক্ষণিকভাবে ডেপ্লয় করুন।"
+                },
+                "support": {
+                    "title": "রিয়েল ২৪/৭ হিউম্যান সাপোর্ট",
+                    "desc": "বটের বদলে সরাসরি ইঞ্জিনিয়ারদের সাথে চ্যাট করুন। কয়েক দিনের জায়গায় আমরা কয়েক মিনিটে সমস্যার সমাধান করি।"
+                },
+                "security": {
+                    "title": "এন্টারপ্রাইজ গ্রেড সিকিউরিটি",
+                    "desc": "ফ্রি SSL, DDoS সুরক্ষা এবং অটোমেটেড ডেইলি ব্যাকআপ সব প্ল্যানেই অন্তর্ভুক্ত।"
+                }
+            }
+        },
+        "shared": {
+            "hero_badge": "ম্যানেজড শেয়ারড হোস্টিং",
+            "hero_title_1": "পারফরম্যান্স-এর",
+            "hero_title_2": "নতুন দিগন্ত।",
+            "hero_subtitle": "লাইটস্পিড এন্টারপ্রাইজ এবং জেন৫ NVMe স্টোরেজের সাথে সীমাহীন গতি অনুভব করুন। আপনার পরবর্তী বড় স্বপ্নের জন্য আমরা তৈরি করেছি সেরা টেক-স্ট্যাক।",
+            "cta_start": "হোস্টিং শুরু করুন",
+            "cta_specs": "স্পেকস দেখুন",
+            "stat_drive": "NVMe ড্রাইভ",
+            "stat_network": "নেটওয়ার্ক",
+            "stat_latency": "ল্যাটেন্সি",
+            "pricing_title": "স্বচ্ছ প্রাইসিং, নেই কোনো লুকানো ফি",
+            "pricing_subtitle": "প্রতিটি ধাপের জন্য শক্তিশালী হোস্টিং সমাধান।",
+            "monthly": "মাসিক",
+            "yearly": "বার্ষিক",
+            "price_currency": "৳",
+            "per_month": "/মাস",
+            "popular_badge": "সবচেয়ে জনপ্রিয়",
+            "cta_choose": "পছন্দ করুন {plan}",
+            "compare_link": "ফিচার টেবিল তুলনা করুন",
+            "infra": {
+                "badge": "আমাদের ইনফ্রাস্ট্রাকচার",
+                "title_1": "তৈরি হয়েছে",
+                "title_2": "আগামীর জন্য।",
+                "desc": "আমরা সাধারণ \"ক্লাউড\" হোস্টিং থেকে অনেক এগিয়ে। আমাদের আইসোলেটেড নোড স্ট্রাকচার এবং হার্ডওয়্যার-লেভেল এআই সুরক্ষা সর্বোচ্চ স্পিড এবং জিরো-ডে ডিফেন্স নিশ্চিত করে।",
+                "sla": "গ্লোবাল SLA",
+                "monitoring": "লাইভ মনিটরিং",
+                "feat_isolation": "হার্ডওয়্যার-লেভেল আইসোলেশন",
+                "feat_disaster": "অটোমেটেড ডিজাস্টার রিকভারি"
+            },
+            "tech_marquee": "গ্লোবাল পার্টনার এবং এন্টারপ্রাইজ টেক-স্ট্যাক",
+            "plans": {
+                "starter": {
+                    "name": "স্টার্টার",
+                    "desc": "ব্যক্তিগত ওয়েবসাইটের জন্য সেরা।"
+                },
+                "pro": {
+                    "name": "প্রো",
+                    "desc": "ক্রমবর্ধমান স্টার্টআপের জন্য উপযোগী।"
+                },
+                "business": {
+                    "name": "বিজনেস",
+                    "desc": "বড় আকারের প্রজেক্টের জন্য উপযুক্ত।"
+                }
+            },
+            "features": {
+                "f1": "১টি ওয়েবসাইট",
+                "f2": "১০ জিবি NVMe স্টোরেজ",
+                "f3": "ফ্রি SSL সার্টিফিকেট",
+                "f4": "স্ট্যান্ডার্ড সাপোর্ট",
+                "f5": "১ vCPU / ২ জিবি র‍্যাম",
+                "f6": "৫টি ওয়েবসাইট",
+                "f7": "২৫ জিবি NVMe স্টোরেজ",
+                "f8": "ফ্রি ডোমেইন",
+                "f9": "প্রায়োরিটি সাপোর্ট",
+                "f10": "AI ভিজ্যুয়ালাইজেশন",
+                "f11": "৪ vCPU / ৮ জিবি র‍্যাম",
+                "f12": "আনলিমিটেড ওয়েবসাইট",
+                "f13": "১০০ জিবি NVMe স্টোরেজ",
+                "f14": "ফ্রি ডোমেইন + প্রাইভেসি",
+                "f15": "২৪/৭ ভিআইপি সাপোর্ট",
+                "f16": "১০ vCPU / ১৬ জিবি র‍্যাম"
+            }
+        },
+        "domain": {
+            "hero_badge": "সুরক্ষিত করুন আপনার ডিজিটাল পরিচয়",
+            "hero_title_1": "আপনার ডোমেইনই",
+            "hero_title_2": "আপনার আসল",
+            "hero_title_3": "পরিচয়।",
+            "hero_subtitle": "SNBD HOST-এর মাধ্যমে আপনার ডিজিটাল অস্তিত্ব সুরক্ষিত করুন।",
+            "hero_subtitle_bold": "১০০% মালিকানা",
+            "hero_subtitle_rest": ", রিয়েল-টাইম DNS, এবং প্রাইভেসি প্রোটেকশন সব ডোমেইনেই থাকছে ফ্রি।",
+            "search_placeholder": "আপনার কাঙ্ক্ষিত ডোমেইনটি খুঁজুন...",
+            "search_btn": "সার্চ",
+            "stats": {
+                "tlds": "TLDs",
+                "privacy": "প্রাইভেসি",
+                "activation": "অ্যাক্টিভেশন",
+                "instant": "তাত্ক্ষণিক"
+            },
+            "features": {
+                "whois": {
+                    "title": "Whois প্রাইভেসি প্রোটেকশন",
+                    "desc": "ব্যক্তিগত তথ্য স্প্যামারদের হাত থেকে সুরক্ষিত রাখুন। এই সেবাটি আমরা আজীবন ফ্রি দিচ্ছি।"
+                },
+                "dns": {
+                    "title": "তাৎক্ষণিক DNS অ্যাক্টিভেশন",
+                    "desc": "ডোমেইন রেজিস্ট্রেশনের কয়েক সেকেন্ডের মধ্যেই লাইভ। সাথে থাকছে অ্যাডভান্সড ম্যানেজমেন্ট প্যানেল।"
+                },
+                "ownership": {
+                    "title": "১০০% মালিকানা গ্যারান্টি",
+                    "desc": "ডোমেইনের সম্পূর্ণ নিয়ন্ত্রণ আপনার হাতে। কোনো লুকানো শর্ত নেই, যখন খুশি ট্রান্সফার করতে পারবেন।"
+                }
+            },
+            "pricing": {
+                "title": "প্রাইসিং",
+                "subtitle": "স্বচ্ছ রিনিউয়াল পলিসি। কোনো লুকানো চার্জ নেই।",
+                "view_all": "সম্পূর্ণ প্রাইজ লিস্ট",
+                "popular": "জনপ্রিয়",
+                "renewal": "রিনিউয়াল",
+                "transfer": "ট্রান্সফার",
+                "search_tld": "{tld} খুঁজুন",
+                "per_year": "/বছর"
+            }
+        },
+        "n8n": {
+            "hero_badge": "ম্যানেজড n8n অটোমেশন",
+            "hero_title_1": "সংযোগ",
+            "hero_title_2": "অটোমেশন",
+            "hero_title_3": "বিশালতা।",
+            "hero_subtitle": "আনলিমিটেড এক্সিকিউশন সহ ম্যানেজড, ডকার-ভিত্তিক n8n ইনস্ট্যান্স ডেপ্লয় করুন। ইনফ্রাস্ট্রাকচারের দুশ্চিন্তা ভুলে যান, শুধু ক্রিয়েটিভ কাজে মন দিন।",
+            "cta_deploy": "নোড ডেপ্লয় করুন",
+            "cta_specs": "স্পেকস দেখুন",
+            "stats": {
+                "stack": "স্ট্যাক",
+                "network": "নেটওয়ার্ক",
+                "storage": "স্টোরেজ"
+            },
+            "console": {
+                "found": "[পাওয়া গেছে]",
+                "engine": "ইনজিন কানেক্টেড",
+                "queue": "কিউ ওয়ার্কার সচল",
+                "active": "নোড একটিভ"
+            },
+            "features_title": "n8n হোস্টিং দিয়ে আমি কী কী করতে পারব?",
+            "features": {
+                "f1": {
+                    "title": "অটোমেট করুন বারংবার করা কাজগুলো",
+                    "desc": "ইমেইল পাঠানো, সোশ্যাল মিডিয়া পোস্ট বা স্প্রেডশীট আপডেট করার মতো কাজগুলো অটোমেট করে ঘণ্টার পর ঘণ্টা সময় বাঁচান — কোনো কোডিং ছাড়াই।"
+                },
+                "f2": {
+                    "title": "আপনার প্রিয় অ্যাপগুলো কানেক্ট করুন",
+                    "desc": "জিমেইল, গুগল শিটস, টেলিগ্রাম, নোশন, স্ল্যাক এবং ৩০০+ অ্যাপের মধ্যে নিরবিচ্ছিন্ন সংযোগ স্থাপন করুন।"
+                },
+                "f3": {
+                    "title": "ব্যবসায়িক গতি বৃদ্ধি",
+                    "desc": "লিড জেনারেশন, CRM আপডেট, রিমাইন্ডার এবং রিপোর্ট অটোমেট করুন। কম পরিশ্রমে পান দ্রুত ব্যবসায়িক প্রবৃদ্ধি।"
+                },
+                "f4": {
+                    "title": "এআই দিয়ে নিন স্মার্ট সিদ্ধান্ত",
+                    "desc": "আপনার ওয়ার্কফ্লোতে OpenAI, GPT বা অন্যান্য এআই টুল যুক্ত করে ইমেইল রাইটিং থেকে শুরু করে টেক্সট অ্যানালাইসিস করুন সহজে।"
+                },
+                "f5": {
+                    "title": "কাস্টম লজিক ও কন্ট্রোল",
+                    "desc": "টাস্ক কখন এবং কীভাবে চলবে তার পূর্ণ নিয়ন্ত্রণ আপনার হাতে। আপনার অটোমেশন চলবে আপনার নিয়মেই।"
+                },
+                "f6": {
+                    "title": "ব্যক্তিগত ও সম্পূর্ণ সুরক্ষিত",
+                    "desc": "সব ওয়ার্কফ্লো আপনার নিজস্ব সার্ভারে চলবে — যা নিরাপদ, ধ্রুত এবং সম্পূর্ণ আপনার নিয়ন্ত্রণে।"
+                }
+            },
+            "instance": {
+                "title": "ইনস্ট্যান্স নির্বাচন",
+                "subtitle": "হাই-কনকারেন্সি অটোমেশনের জন্য অপ্টিমাইজড ইনস্ট্যান্স, এন্টারপ্রাইজ গ্রেড হার্ডওয়্যারে ডেপ্লয়মেন্ট।",
+                "popular": "সবার পছন্দ",
+                "cycle": {
+                    "monthly": "মাসিক",
+                    "yearly": "বার্ষিক",
+                    "free": "২ মাস ফ্রি"
+                },
+                "specs": {
+                    "cpu": "সিপিইউ পাওয়ার",
+                    "ram": "মেমরি/র‍্যাম",
+                    "nvme": "NVMe SSD",
+                    "db": "ডিবি টাইপ",
+                    "flow": "ফ্লো মোড"
+                },
+                "benefits": {
+                    "deploy": "ইনস্ট্যান্ট n8n ডেপ্লয়",
+                    "backup": "ডেইলি ব্যাকআপ অন্তর্ভুক্ত"
+                },
+                "cta": "অর্ডার দিন",
+                "footer": "সব প্ল্যানেই ফ্রি SSL, n8n বাইনারি এবং ২৪/৭ টেকনিক্যাল সাপোর্ট থাকছে।",
+                "footer_custom": "কাস্টম এন্টারপ্রাইজ সল্যুশন খুঁজছেন? আমাদের সাথে যোগাযোগ করুন।"
+            }
+        },
+        "about": {
+            "story_badge": "SNBD-এর পেছনের গল্প",
+            "h2_1": "উদ্ভাবকদের ছোঁয়ায় তৈরি,",
+            "h2_2": "আগামীর জন্য।",
+            "desc": "বাংলাদেশের মানুষকে দ্রুততম হোস্টিং অভিজ্ঞতা দেওয়ার লক্ষ্য নিয়ে SNBD HOST-এর যাত্রা শুরু হয়। আমরা নিজেরাও ধীরগতির BDIX কানেকশন আর সাধারণ সাপোর্টের তিক্ত অভিজ্ঞতা পেয়েছি। আর এই সমস্যার স্থায়ী সমাধানের জন্যই আমরা সম্পূর্ণ নিজস্ব ইনফ্রাস্ট্রাকচার গড়ে তুলেছি।",
+            "quote": "\"আমাদের মূল লক্ষ্য কেবল বড় হোস্টিং কোম্পানি হওয়া নয়, বরং আপনার ডিজিটাল যাত্রার সবচেয়ে বিশ্বস্ত সঙ্গী হওয়া।\"",
+            "founder": "SNBD ফাউন্ডার টিম",
+            "department": "ইনোভেশন ডিপার্টমেন্ট",
+            "mission": {
+                "title": "আমাদের মিশন",
+                "desc": "বাংলাদেশের প্রতিটি ডেভেলপার এবং স্টার্টআপের জন্য হাই-পারফরম্যান্স হোস্টিংকে সহজলভ্য করে তোলা।"
+            },
+            "vision": {
+                "title": "আমাদের ভিশন",
+                "desc": "এআই (AI) চালিত অ্যাপ্লিকেশন এবং ব্রতী প্রজন্মের ওয়েব অভিজ্ঞতার গ্লোবাল ব্যাকবোন হওয়া।"
+            },
+            "community": {
+                "title": "কমিউনিটিই অগ্রাধিকার",
+                "desc": "আমরা শুধু সার্ভার ভাড়া দিই না; বরং আন্তরিক কাস্টমার সার্ভিসের মাধ্যমে গভীর সম্পর্ক গড়ে তুলি।"
+            },
+            "cta_title": "ডিজিটাল বিপ্লবে আপনিও শামিল হোন",
+            "cta_desc": "সেরাদের জন্য তৈরি ইনফ্রাস্ট্রাকচারের অভিজ্ঞতা নিতে প্রস্তুত তো? আজই যোগ দিন SNBD HOST ব্যবহারকারী ১০,০০০+ বিজনেসের সাথে।",
+            "cta_btn": "যাত্রার সূচনা করুন এখনই 🚀"
+        },
+        "footer": {
+            "desc": "ডেভেলপার, স্টার্টআপ এবং এআই উদ্ভাবকদের জন্য আধুনিক হোস্টিং ইনফ্রাস্ট্রাকচার।",
+            "product": "প্রোডাক্টস",
+            "company": "কোম্পানি",
+            "newsletter_title": "আপডেটেড থাকুন",
+            "newsletter_desc": "লেটেস্ট আপডেট এবং এআই হোস্টিং টিপস পেতে আমাদের সাথে যুক্ত হন।",
+            "email_placeholder": "আপনার ইমেইল অ্যাড্রেস",
+            "copyright": "&copy; ২০২৪ SNBD HOST। সর্বস্বত্ব সংরক্ষিত।",
+            "status": "সিস্টেম অপারেশনাল",
+            "cta_launch": "আপনি কি প্রস্তুত?",
+            "cta_btn": "আজই শুরু করুন"
+        },
+        "quiz": {
+            "progress": "{total}-এর মধ্যে {current} নং প্রশ্ন",
+            "thinking": "আপনার প্রয়োজনীয়তা যাচাই করা হচ্ছে...",
+            "result_title": "আমরা সেরা একটি সল্যুশন পেয়েছি!",
+            "result_subtitle": "আপনার তথ্যের ভিত্তিতে আমরা নিচের প্ল্যানটি সাজেস্ট করছি:",
+            "match_badge": "১০০% ম্যাচ",
+            "stats": {
+                "ai_business": "এআই (AI) এবং ক্রমবর্ধমান ব্যবসার জন্য সেরা",
+                "guarantee": "৩০ দিনের মানি ব্যাক গ্যারান্টি"
+            },
+            "cta_launch": "সার্ভার চালু করুন এখনই",
+            "questions": {
+                "q1": {
+                    "text": "আপনি কী তৈরি করছেন?",
+                    "options": {
+                        "business": "বিজনেস ওয়েবসাইট",
+                        "app": "ওয়েব অ্যাপ্লিকেশন",
+                        "ai": "এআই / অটোমেশন",
+                        "personal": "ব্যক্তিগত ব্লগ"
+                    }
+                },
+                "q2": {
+                    "text": "প্রত্যাশিত ট্রাফিক কেমন?",
+                    "options": {
+                        "low": "মাত্র শুরু করছি (<১কে)",
+                        "medium": "মাঝারি (১০কে+)",
+                        "high": "অত্যধিক ট্রাফিক (১০০কে+)"
+                    }
+                },
+                "q3": {
+                    "text": "বাজেট কেমন হতে পারে?",
+                    "options": {
+                        "budget": "সাশ্রয়ী (Budget Friendly)",
+                        "value": "সেরা ভ্যালু (Best Value)",
+                        "performance": "সর্বোচ্চ পারফরম্যান্স"
+                    }
+                },
+                "q4": {
+                    "text": "অডিয়েন্স মূলত কোথাকার?",
+                    "options": {
+                        "bd": "বাংলাদেশ (BDIX)",
+                        "global": "ইন্টারন্যাশনাল",
+                        "mixed": "দুই জায়গাতেই"
+                    }
+                },
+                "q5": {
+                    "text": "আপনার কাছে কোনটি সবচেয়ে গুরুত্বপূর্ণ?",
+                    "options": {
+                        "speed": "অবিশ্বাস্য গতি",
+                        "support": "সেরা কাস্টমার সাপোর্ট",
+                        "price": "সাশ্রয়ী মূল্য"
+                    }
+                },
+                "q6": {
+                    "text": "এটি মূলত কার জন্য?",
+                    "options": {
+                        "personal": "আমার নিজের জন্য",
+                        "business": "আমার ব্যবসার জন্য",
+                        "client": "আমার ক্লায়েন্টের জন্য"
+                    }
+                },
+                "q7": {
+                    "text": "নতুন শুরু নাকি মাইগ্রেশন?",
+                    "options": {
+                        "new": "একেবারেই নতুন প্রজেক্ট",
+                        "migration": "বর্তমান সাইট মাইগ্রেশন করতে চাই"
+                    }
+                }
+            }
+        },
+        "trust": {
+            "title": "নির্ভরযোগ্য পারফরম্যান্স।",
+            "subtitle": "আমাদের ওপর আপনার আস্থা কেন থাকবে দেখুন।",
+            "stats": {
+                "uptime": "আপটাইম",
+                "sites": "হোস্ট করা সাইট",
+                "latency": "BDIX লেটেন্সি",
+                "support": "এক্সপার্ট সাপোর্ট"
+            },
+            "testimonials": {
+                "t1": {
+                    "quote": "SNBD Host আমাদের কাজের ধরন পুরোপুরি বদলে দিয়েছে। BDIX লেটেন্সি নেই বললেই চলে, আর তাদের সাপোর্ট সত্যিই অনেক কার্যকর।",
+                    "author": "আহমেদ আর.",
+                    "role": "CTO, TechBD"
+                },
+                "t2": {
+                    "quote": "আমি আমার n8n অটোমেশনগুলো এখানে মুভ করেছি এবং এগুলো কোনো রকম সমস্যা ছাড়াই ২৪/৭ চলছে। অবশেষে এমন একটা হোস্ট পেলাম যারা AI এজেন্টগুলোর প্রয়োজনীয়তা বোঝে।",
+                    "author": "সারা জে.",
+                    "role": "অটোমেশন ইঞ্জিনিয়ার"
+                },
+                "t3": {
+                    "quote": "মাইগ্রেশন ছিল একদম তাৎক্ষণিক। আমার আগের শেয়ারড হোস্টিংয়ের তুলনায় পারফরম্যান্স প্রায় ৪০০% বৃদ্ধি পেয়েছে।",
+                    "author": "তানভীর এইচ.",
+                    "role": "ফাউন্ডার, ShopNow"
+                }
+            }
+        },
+        "vps": {
+            "hero_badge": "এক্সট্রিম পারফরম্যান্স নোড",
+            "hero_title_1": "স্কেলেবল",
+            "hero_title_2": "ক্লাউড ভিপিএস",
+            "hero_title_3": "ইনস্ট্যান্ট ডেপ্লয়।",
+            "hero_subtitle": "AMD EPYC™ প্রসেসর এবং Gen5 NVMe স্টোরেজ সহ এন্টারপ্রাইজ-গ্রেড ক্লাউড সার্ভার।",
+            "step_region": "১. অঞ্চল নির্বাচন করুন",
+            "step_image": "২. ইমেজ নির্বাচন করুন",
+            "step_size": "৩. সাইজ নির্বাচন করুন",
+            "deploy_btn": "ড্রপলেট ডেপ্লয় করুন",
+            "hourly": "ঘন্টা",
+            "monthly": "মাস",
+            "recommended": "প্রস্তাবিত",
+            "regions": {
+                "ny": "নিউ ইয়র্ক",
+                "sf": "সান ফ্রান্সিসকো",
+                "ams": "অ্যামস্টারডাম",
+                "sg": "সিঙ্গাপুর",
+                "lon": "লন্ডন",
+                "fra": "ফ্রাঙ্কফুট",
+                "tor": "টরন্টো",
+                "blr": "ব্যাঙ্গালোর",
+                "syd": "সিডনি"
+            },
+            "plans": {
+                "shared": "শেয়ারড সিপিইউ",
+                "dedicated": "ডেডিকেটেড সিপিইউ",
+                "basic": "বেসিক",
+                "general": "সাধারণ উদ্দেশ্য",
+                "cpu": "সিপিইউ-অপ্টিমাইজড",
+                "memory": "মেমরি-অপ্টিমাইজড",
+                "storage": "স্টোরেজ-অপ্টিমাইজড",
+                "regular": "রেগুলার",
+                "premium_intel": "প্রিমিয়াম ইন্টেল",
+                "premium_amd": "প্রিমিয়াম এএমডি",
+                "ssd": "এসএসডি",
+                "nvme": "NVMe এসএসডি"
+            }
+        },
+        "support": {
+            "hero_title": "আমরা আপনাকে কীভাবে সাহায্য করতে পারি?",
+            "hero_subtitle": "যেকোনো প্রশ্নের উত্তর খুঁজুন, আমাদের টিমের সাথে কথা বলুন অথবা টেকনিক্যাল সহায়তা নিন।",
+            "search_placeholder": "ডকুমেন্টেশন খুঁজুন...",
+            "channels": {
+                "docs_title": "ডকুমেন্টেশন",
+                "docs_desc": "টিউটোরিয়াল এবং গাইড ব্রাউজ করুন",
+                "chat_title": "লাইভ চ্যাট",
+                "chat_desc": "WhatsApp-এ চ্যাট করুন",
+                "ticket_title": "সাপোর্ট টিকেট",
+                "ticket_desc": "এক্সপার্ট সাহায্যের জন্য টিকেট খুলুন",
+                "call_title": "ফোন সাপোর্ট",
+                "call_desc": "সরাসরি এক্সপার্টের সাথে কথা বলুন"
+            },
+            "faq": {
+                "title": "সচরাচর জিজ্ঞাসিত প্রশ্ন",
+                "q1": "আমি কিভাবে আমার সাইট মাইগ্রেট করব?",
+                "a1": "আমরা ফ্রি মাইগ্রেশন সুবিধা দিচ্ছি! শুধু একটি টিকেট খুলুন, বাকিটা আমাদের টিম দেখবে।",
+                "q2": "আপনারা কি পেমেন্ট মেথড গ্রহণ করেন?",
+                "a2": "আমরা বিকাশ, নগদ, রকেট, ব্যাংক ট্রান্সফার এবং সব ধরণের ক্রেডিট কার্ড গ্রহণ করি।",
+                "q3": "রিফান্ড পলিসি আছে কি?",
+                "a3": "হ্যাঁ, আমাদের শেয়ার্ড হোস্টিং প্ল্যানগুলোতে ৩০ দিনের মানিব্যাগ গ্যারান্টি রয়েছে।"
+            },
+            "contact": {
+                "email": "ইমেইল করুন",
+                "office": "আমাদের অফিস"
+            }
+        }
+    }
+}
