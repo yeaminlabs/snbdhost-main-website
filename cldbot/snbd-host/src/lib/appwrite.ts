@@ -1,8 +1,8 @@
 import { Client, Account, Databases } from "appwrite";
 
 const client = new Client()
-    .setEndpoint("https://tool1.snbdhost.com/v1")
-    .setProject("69813dfc003c43c413d3");
+    .setEndpoint(import.meta.env.VITE_APPWRITE_ENDPOINT)
+    .setProject(import.meta.env.VITE_APPWRITE_PROJECT);
 
 const account = new Account(client);
 const databases = new Databases(client);
