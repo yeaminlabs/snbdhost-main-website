@@ -5,6 +5,7 @@ import Layout from './components/Layout';
 import Home from './pages/Home';
 import N8NHosting from './pages/N8NHosting';
 import DomainSearch from './pages/DomainSearch';
+import DomainTransfer from './pages/DomainTransfer';
 import SharedHosting from './pages/SharedHosting';
 import VPSHosting from './pages/VPSHosting';
 import Support from './pages/Support';
@@ -45,6 +46,9 @@ function App() {
 
                   <Route path="/domain" element={<DomainSearch />} />
                   <Route path="/bn/domain" element={<DomainSearch />} />
+
+                  <Route path="/domain-transfer" element={<DomainTransfer />} />
+                  <Route path="/bn/domain-transfer" element={<DomainTransfer />} />
 
                   <Route path="/shared-hosting" element={<SharedHosting />} />
                   <Route path="/bn/shared-hosting" element={<SharedHosting />} />
