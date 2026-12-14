@@ -8,9 +8,12 @@ import DomainSearch from './pages/DomainSearch';
 import SharedHosting from './pages/SharedHosting';
 import VPSHosting from './pages/VPSHosting';
 import Support from './pages/Support';
+import Agent from './pages/Agent';
 import AdminDashboard from './pages/admin/AdminDashboard';
 import AdminLogin from './pages/admin/AdminLogin';
 import AdminContent from './pages/admin/AdminContent';
+import AdminSettings from './pages/admin/AdminSettings';
+import DashboardOverview from './pages/dashboard/DashboardOverview';
 import ProtectedRoute from './components/ProtectedRoute';
 
 import { LanguageProvider } from './contexts/LanguageContext';
@@ -18,7 +21,7 @@ import { AuthProvider } from './contexts/AuthContext';
 import { CMSProvider } from './contexts/CMSContext';
 import { ThemeProvider } from './contexts/ThemeContext';
 
-import AdminTypography from './admin/AdminTypography';
+
 
 function App() {
   useEffect(() => {
@@ -55,12 +58,21 @@ function App() {
                   <Route path="/support" element={<Support />} />
                   <Route path="/bn/support" element={<Support />} />
 
+                  <Route path="/agent" element={<Agent />} />
+                  <Route path="/bn/agent" element={<Agent />} />
+
+
+                  {/* User Dashboard */}
+                  <Route path="/dashboard" element={<DashboardOverview />} />
+                  <Route path="/bn/dashboard" element={<DashboardOverview />} />
+
                   {/* Admin Routes */}
                   <Route path="/admin/login" element={<AdminLogin />} />
 
                   <Route element={<ProtectedRoute />}>
                     <Route path="/admin" element={<AdminDashboard />} />
                     <Route path="/admin/content" element={<AdminContent />} />
+                    <Route path="/admin/settings" element={<AdminSettings />} />
                   </Route>
                 </Routes>
               </Layout>
